@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/card-board/index.html"
+    }
+  ]
+}
+
